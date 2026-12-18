@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Cofre de Senhas Local — MVP funcional">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="0.6" stop-color="#042f2e"/>
+      <stop offset="1" stop-color="#134e4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#fundo)"/>
+  <!-- cadeado do cofre -->
+  <g fill="none" stroke="#2dd4bf" stroke-width="10">
+    <path d="M 965 150 v-35 a55 55 0 0 1 110 0 v35"/>
+  </g>
+  <rect x="930" y="145" width="180" height="130" rx="18" fill="#0b1026" stroke="#2dd4bf" stroke-width="4"/>
+  <circle cx="1020" cy="195" r="17" fill="#2dd4bf"/>
+  <rect x="1012" y="200" width="16" height="38" rx="8" fill="#2dd4bf"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" fill="#99f6e4" text-anchor="middle">
+    <text x="1020" y="302">PBKDF2 · HKDF · HMAC</text>
+  </g>
+  <text x="70" y="118" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="56" font-weight="700" fill="#ffffff">Cofre de Senhas Local</text>
+  <text x="72" y="168" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="25" fill="#ccfbf1">Cofre offline cifrado — estudo de criptografia no seu computador</text>
+  <text x="72" y="205" font-family="Consolas, Menlo, monospace" font-size="20" fill="#5eead4">python3 src/main.py iniciar</text>
+  <g>
+    <rect x="72" y="232" width="215" height="40" rx="20" fill="#0d9488"/>
+    <circle cx="98" cy="252" r="7" fill="#ffffff"/>
+    <text x="114" y="259" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">MVP FUNCIONAL</text>
+  </g>
+  <text x="308" y="259" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" fill="#99f6e4">17 testes passando · Python · sem dependências</text>
+<g aria-label="logotipo"><rect x="1088" y="18" width="94" height="94" rx="24" fill="#713f12" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/><text x="1135" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff">🔒</text></g>
+</svg>
